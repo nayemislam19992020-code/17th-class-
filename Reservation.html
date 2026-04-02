@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation </title>
+    <!--fontawesome cdn link here-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!--type script js cdn link here-->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!--bootstap link here-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <!--Custom css link here-->
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <!--nav section start here-->
+    <nav>
+      <div class="container nav-container">
+        <a href="index.html">
+          <h4><img src="images/logo.png" alt="images.logo"></h4>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li class="dropdown service-dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#airport-transfer">Airport Transfer</a></li>
+              <li><a class="dropdown-item" href="#auschwitz">Auschwitz</a></li>
+              <li><a class="dropdown-item" href="#energylandia">Energylandia</a></li>
+              <li><a class="dropdown-item" href="#river-rafting">River Rafting</a></li>
+              <li><a class="dropdown-item" href="#salt-mine">Salt Mine Wieliczka</a></li>
+              <li><a class="dropdown-item" href="#shooting-range">Shooting Range</a></li>
+              <li><a class="dropdown-item" href="#thermal-bath">Thermal Bath</a></li>
+              <li><a class="dropdown-item" href="#zakopane-tour">Zakopane Tour</a></li>
+              <li><a class="dropdown-item" href="#zakopane-thermal">Zakopane & Thermal</a></li>
+            </ul>
+          </li>
+          <li><a href="#ourblog">OurBlog</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="lang-item">
+            <div class="lang-menu">
+              <div class="selected-lang" id="selectedLang">
+                English
+              </div>
+              <ul>
+                <li><a href="#" class="de" data-lang="German" data-flag="de">German</a></li>
+                <li><a href="#" class="us" data-lang="English" data-flag="us">English</a></li>
+                <li><a href="#" class="fr" data-lang="French" data-flag="fr">French</a></li>
+                <li><a href="#" class="ae" data-lang="Arabic" data-flag="ae">Arabic</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="#" class="btn">Book Now</a></li>
+        </ul>
+        <button id="open-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        <button id="close-menu-btn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </nav>
+    <!--nav section end here-->
+    
+    <!--our services section start here-->
+    <div class="container services-container" id="services">
+      <div class="gallery2">
+        <img src="images/banner 4.jpg">
+        <div class="services-content">
+          
+          <h5 class="border-bottom">
+             Reservation
+          </h5>
+          <p>
+            Personalize your Reservation Now…</p>
+        </div>
+      </div>
+    </div>
+    
+    
+    <!--  our services sction end here-->
+    <div class=" container reservation-container" id="reservation">
+      <form>
+        <div class="row">
+          <div class="form-group">
+            <label>
+            Number of People *</label>
+            <input type="number" name="form_fields[field_fc35949]" id="form-field-field_fc35949" class="elementor-field elementor-size-sm  elementor-field-textual" required="required" min="" max="">
+          </div>
+          
+          <div class="form-group">
+            <label>8Type of Tour / Transfer</label>
+            <select>
+              <option>Airport Transfer</option>
+              <option>Auschwitz</option>
+              <option>Energylandia</option>
+              <option>River Rafting</option>
+              <option> Salt Mine Wieliczka</option>
+              <option>Shooting Range</option>
+              <option>Thermal Baths</option>
+              <option>Zakopane Tour</option>
+              <option>Zakopane & Thermal</option>
+              <option>Energyland</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="password" placeholder="Your Full Name">
+        </div>
+        <div class="form-group">
+          <label>Your Email * </label>
+          <input type="text" placeholder="nayemislam19992020@gmail.com">
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="text" placeholder="Phone Number With Country code">
+        </div>
+        <div class="row">
+          <div class="form-group">
+            <label>Date *</label>
+            <input type="text" placeholder="Select Data">
+          </div>
+          
+          <div class="form-group">
+            <label>Time</label>
+            <input type="text" placeholder="Select Time">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Pickup Location *</label>
+          <input type="text" placeholder="Palce of Meeting">
+        </div>
+        <div class="form-group">
+          <label>Your Message *</label>
+          <textarea class="elementor-field-textual elementor-field  elementor-size-sm" name="form_fields[field_ced30c6]" id="form-field-field_ced30c6" rows="4" placeholder="  If you want to visit any other place please contact us directly or write here."></textarea>
+        </div>
+        <button class="elementor-button elementor-size-lg" type="submit">
+        <span class="elementor-button-content-wrapper">
+          <span class="elementor-button-text">Book Now</span>
+        </span>
+        </button>
+      </form>
+    </div>
+    <!--my footer section start here-->
+    <footer class="footer">
+      
+      <div class="container footer-container">
+        <!-- Column 1 -->
+        <div class="footer-1">
+          <h4><img src="images/logo.png" alt="Logo"></h4>
+          <ul class="footer-social">
+            <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+          </ul>
+          <div class="footer-contact">
+            <a href="#"><i class="fa-brands fa-square-whatsapp"></i> +01778030554</a>
+            <a href="#"><i class="fa-regular fa-envelope"></i> nayemislam19992020@gmail.com</a>
+          </div>
+        </div>
+        <!-- Column 2 -->
+        <div class="footer-card">
+          <h3>Services</h3>
+          <ul class="footer-list">
+            <li><img src="images/tikchinho.jpg"> Airport Transfer</li>
+            <li><img src="images/tikchinho.jpg"> Auschwitz</li>
+            <li><img src="images/tikchinho.jpg"> Energylandia</li>
+            <li><img src="images/tikchinho.jpg"> Dunajec River</li>
+          </ul>
+        </div>
+        <!-- Column 3 -->
+        <div class="footer-card">
+          <h3>Tours</h3>
+          <ul class="footer-list">
+            <li><img src="images/tikchinho.jpg"> Wieliczka Salt Mine</li>
+            <li><img src="images/tikchinho.jpg"> Shooting Range</li>
+            <li><img src="images/tikchinho.jpg"> Thermal Baths</li>
+            <li><img src="images/tikchinho.jpg"> Zakopane Tour</li>
+          </ul>
+        </div>
+        <!-- Column 4 -->
+        <div class="footer-card">
+          <h3>Working Hours</h3>
+          <ul class="footer-list">
+            <li><img src="images/tikchinho.jpg"> Sunday: As per demand</li>
+            <li><img src="images/tikchinho.jpg"> Privacy Policy</li>
+            <li><img src="images/tikchinho.jpg"> Terms & Conditions</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-copyright">
+        <small>© Developed by Nayem</small>
+      </div>
+    </footer>
+    <!--my footer section end here-->
+    <!-- Bootstrap JS (REQUIRED for dropdown) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script>
+    $(document).ready(function(){
+    $('.banner-slider').owlCarousel({
+    items:1,
+    loop:true,
+    autoplay:true,
+    autoplayTimeout:1000,
+    autoplayHoverPause:true,
+    dots:true,
+    nav:false
+    });
+    });
+    </script>
+    <script>
+    // ===== MOBILE NAV MENU =====
+    const menu = document.querySelector('.nav-menu');
+    const openBtn = document.querySelector('#open-menu-btn');
+    const closeBtn = document.querySelector('#close-menu-btn');
+    openBtn.addEventListener('click', () => {
+    menu.style.display = 'flex';
+    openBtn.style.display = 'none';
+    closeBtn.style.display = 'inline-block';
+    });
+    closeBtn.addEventListener('click', () => {
+    menu.style.display = 'none';
+    closeBtn.style.display = 'none';
+    openBtn.style.display = 'inline-block';
+    });
+    // nav color change on scroll
+    window.addEventListener('scroll', () => {
+    document.querySelector('nav')
+    .classList.toggle('window-scroll', window.scrollY > 100);
+    });
+    // ===== LANGUAGE SWITCH =====
+    const selectedLang = document.getElementById("selectedLang");
+    const langOptions = document.querySelectorAll(".lang-menu ul li a");
+    // default
+    const defaultLang = "English";
+    const defaultFlag = "us";
+    // load saved
+    const savedLang = localStorage.getItem("siteLang");
+    const savedFlag = localStorage.getItem("siteFlag");
+    if (savedLang && savedFlag) {
+    selectedLang.textContent = savedLang;
+    selectedLang.style.setProperty(
+    "--flag",
+    `url(https://flagcdn.com/w20/${savedFlag}.png)`
+    );
+    } else {
+    selectedLang.textContent = defaultLang;
+    selectedLang.style.setProperty(
+    "--flag",
+    `url(https://flagcdn.com/w20/${defaultFlag}.png)`
+    );
+    }
+    // click change
+    langOptions.forEach(option => {
+    option.addEventListener("click", function (e) {
+    e.preventDefault();
+    const langText = this.dataset.lang;
+    const flagCode = this.dataset.flag;
+    selectedLang.textContent = langText;
+    selectedLang.style.setProperty(
+    "--flag",
+    `url(https://flagcdn.com/w20/${flagCode}.png)`
+    );
+    localStorage.setItem("siteLang", langText);
+    localStorage.setItem("siteFlag", flagCode);
+    });
+    });
+    </script>
+  </body>
+</html>
